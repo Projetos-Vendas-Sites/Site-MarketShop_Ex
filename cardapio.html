@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cardápio | Tâmara Esfiharia e Café</title>
+  <meta name="description" content="Cardápio digital da Tâmara: esfihas, salgados, pratos, doces e bebidas.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&family=Outfit:wght@500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="aviso-demo">Site de demonstração. Nome, preços e avaliações são fictícios.</div>
+
+  <header class="topo">
+    <div class="conteudo topo-linha">
+      <a class="marca" href="index.html">
+        <img src="assets/img/logo.svg" alt="">
+        <span>Tâmara</span>
+      </a>
+      <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="index.html">Início</a>
+        <a href="cardapio.html" aria-current="page">Cardápio</a>
+        <a href="avaliacoes.html">Avaliações</a>
+        <a class="botao" href="cardapio.html">Fazer pedido</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cabecalho-pagina">
+      <div class="conteudo">
+        <h1>Cardápio</h1>
+        <p>Toque em Adicionar para montar seu pedido e envie pelo WhatsApp. Valores de exemplo.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="conteudo cardapio-grade">
+
+        <div>
+          <div class="categorias" role="group" aria-label="Categorias do cardápio">
+            <button class="categoria" type="button" data-categoria="Esfihas" aria-pressed="true">Esfihas</button>
+            <button class="categoria" type="button" data-categoria="Salgados" aria-pressed="false">Salgados</button>
+            <button class="categoria" type="button" data-categoria="Pratos" aria-pressed="false">Pratos</button>
+            <button class="categoria" type="button" data-categoria="Doces" aria-pressed="false">Doces</button>
+            <button class="categoria" type="button" data-categoria="Bebidas" aria-pressed="false">Bebidas</button>
+          </div>
+          <ul class="itens" id="lista-itens"></ul>
+        </div>
+
+        <aside class="pedido" aria-label="Seu pedido">
+          <h2>Seu pedido</h2>
+          <p class="pedido-vazio" id="pedido-vazio">Nenhum item ainda. Toque em Adicionar.</p>
+          <ul class="pedido-lista" id="pedido-lista"></ul>
+          <p class="pedido-total"><span>Total</span><strong id="pedido-total">R$ 0,00</strong></p>
+          <a class="botao" id="pedido-enviar" href="#" aria-disabled="true">Enviar pelo WhatsApp</a>
+          <p class="pedido-nota">O pedido só é confirmado depois da nossa resposta no WhatsApp.</p>
+        </aside>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="conteudo">
+      <div class="info-grade">
+        <div>
+          <h2>Endereço</h2>
+          <p>Av. das Acácias, 450</p>
+          <p>Jardim Bela Vista</p>
+        </div>
+        <div>
+          <h2>Horário</h2>
+          <p>Terça a sábado, das 11h às 22h</p>
+          <p>Domingo, das 11h às 17h</p>
+          <p>Fechado na segunda</p>
+        </div>
+        <div>
+          <h2>Contato</h2>
+          <p>WhatsApp: (11) 90000-0000</p>
+          <p>Instagram: @tamaraesfiharia</p>
+        </div>
+      </div>
+      <p class="rodape-fim">© 2026 Tâmara Esfiharia e Café. Site de demonstração.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
